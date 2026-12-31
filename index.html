@@ -1,111 +1,230 @@
+---
+layout: null
+---
 <!doctype html>
-<html lang="en">
+<html lang="ru">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Vladimir Vlasov</title>
-  <meta name="description" content="Vladimir Vlasov — manager, triathlete.">
+  <meta name="color-scheme" content="only light">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="referrer" content="no-referrer">
+  <title>Сайты · Vladimir Vlasov</title>
+  <meta name="description" content="Vladimir Vlasov · Мои сайты на vvmdot.ru">
   <meta property="og:title" content="Vladimir Vlasov">
   <meta property="og:description" content="man · husband · father · son · brother · manager · triathlete">
   <meta property="og:type" content="profile">
-  <meta name="theme-color" content="#f4ede0" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#050d1c" media="(prefers-color-scheme: dark)">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23050d1c'/%3E%3Ctext x='32' y='42' font-family='-apple-system,Segoe UI,sans-serif' font-size='28' font-weight='600' fill='%23ede1c8' text-anchor='middle'%3EVV%3C/text%3E%3C/svg%3E">
-  <style>
+  <link rel="canonical" href="https://vvmdot.ru/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%231f1f1f'/%3E%3Cpath d='M9 19l11 26 11-26m2 0 11 26 11-26' stroke='white' stroke-width='5' stroke-linejoin='round' fill='none'/%3E%3Ccircle cx='54' cy='45' r='4' fill='%23fa4b1e'/%3E%3C/svg%3E">
+  <style id="owner-html-style">
     :root {
-      --bg: #f4ede0;
-      --fg: #2a2520;
-      --muted: #7a6f5c;
+      color-scheme: only light;
+      --paper: #fff;
+      --ink: #1f1f1f;
+      --muted: #666;
+      --line: #ececec;
+      --accent: #fa4b1e;
+      --accent-ink: #c8390e;
+      --accent-tint: #fff3ee;
+      --text-font: "YS Text", -apple-system, "Helvetica Neue", Arial, sans-serif;
+      --heading-font: "YS Display", var(--text-font);
+      background: var(--paper);
+      color: var(--ink);
     }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #050d1c;
-        --fg: #ede1c8;
-        --muted: #6d7d92;
-      }
-    }
-    * { box-sizing: border-box; }
-    html, body {
-      margin: 0;
-      padding: 0;
-      min-height: 100%;
-      background: var(--bg);
-      color: var(--fg);
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
+    *, *::before, *::after { box-sizing: border-box; }
     body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1rem/1.5 var(--text-font);
+      font-variant-numeric: tabular-nums;
+    }
+    .html-sheet {
+      max-width: 1180px;
+      margin-inline: auto;
+      padding: clamp(18px, 3.5vw, 36px) clamp(16px, 4vw, 44px);
+    }
+    .html-sheet h1 {
+      margin: 1.4rem 0 .4rem;
+      font: 700 clamp(1.65rem, 3.25vw, 2.375rem)/1.13 var(--heading-font);
+      letter-spacing: -.01em;
+    }
+    .html-sheet h2 { font: 700 clamp(1.3rem, 2.4vw, 1.6rem)/1.2 var(--heading-font); }
+    .html-sheet :is(h2,h3,p) { margin: 0; }
+    .html-intro::after {
+      content: ""; display: block; width: 64px; height: 4px; margin-top: 1rem; border-radius: 2px; background: var(--accent);
+    }
+    .html-sheet :focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 4px; }
+  </style>
+  <style>
+    body {
+      min-block-size: 100vh;
+      min-block-size: 100svh;
       display: flex;
       flex-direction: column;
-      min-height: 100vh;
-      min-height: 100dvh;
+      overflow-wrap: anywhere;
     }
-    main {
-      flex: 1;
-      display: grid;
-      place-items: center;
-      padding: 3rem 1.25rem 2rem;
+    main.html-sheet {
+      inline-size: 100%;
+      margin-block: auto;
+      padding-block: clamp(2rem, 7vh, 5rem);
     }
-    .card {
-      text-align: center;
-      max-width: 36rem;
-      width: 100%;
-    }
+    .html-intro { text-align: center; }
+    .html-intro::after { margin: 1.5rem auto 0; }
     .avatar {
-      width: clamp(120px, 32vw, 150px);
-      aspect-ratio: 1;
-      margin: 0 auto 1.5rem;
+      display: block;
+      inline-size: clamp(5.25rem, 12vw, 7.5rem);
+      block-size: auto;
+      margin-inline: auto;
       border-radius: 50%;
-      background-image: url('avatar.jpg');
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-      box-shadow:
-        0 10px 30px rgba(0, 0, 0, 0.18),
-        inset 0 0 0 1px rgba(0, 0, 0, 0.08);
     }
-    h1 {
-      margin: 0 0 0.85rem;
-      font-size: clamp(1.5rem, 6vw, 2.25rem);
-      font-weight: 600;
-      letter-spacing: -0.01em;
-      line-height: 1.2;
-    }
-    ul.bio {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      align-items: baseline;
+    .bio {
       color: var(--muted);
-      font-size: clamp(0.95rem, 3.6vw, 1.05rem);
-      line-height: 1.6;
+      text-wrap: balance;
+      font-size: clamp(.9375rem, 1.65vw, 1.0625rem);
     }
-    ul.bio li { display: flex; align-items: baseline; }
-    ul.bio li:not(:last-child)::after {
-      content: "·";
-      margin: 0 0.55rem;
-      opacity: 0.55;
+    nav { container-type: inline-size; }
+    ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+      gap: 1rem;
+      max-inline-size: 64rem;
+      margin: clamp(2rem, 5vw, 3.5rem) auto 0;
+      padding: 0;
+      list-style: none;
+    }
+    li { min-inline-size: 0; }
+    a {
+      display: block;
+      block-size: 100%;
+      background: var(--paper);
+      color: var(--ink);
+      border: 1px solid #e3e3e3;
+      border-radius: 1.5rem;
+      text-decoration: none;
+    }
+    article {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-areas: "art arrow" "title title" "address address";
+      align-items: start;
+      padding: 1.375rem 1.5rem 1.5rem;
+      row-gap: .3rem;
+    }
+    svg { display: block; }
+    .art {
+      grid-area: art;
+      inline-size: min(100%, 7.25rem);
+      block-size: auto;
+      margin-block-end: 1.25rem;
+    }
+    .shadow { fill: var(--line); stroke: none; }
+    h2 { grid-area: title; letter-spacing: -.02em; }
+    article p { grid-area: address; font-size: .9375rem; color: var(--muted); }
+    .arrow { grid-area: arrow; color: var(--muted); }
+    a:is(:hover, :focus-visible, :active) { border-color: var(--accent); }
+    a:is(:hover, :focus-visible, :active) .arrow { color: var(--accent-ink); }
+    a:active { background: var(--accent-tint); }
+    @media (prefers-reduced-motion: no-preference) {
+      a { transition: border-color 180ms; }
+      .arrow { transition: transform 180ms, color 180ms; }
+      a:is(:hover, :focus-visible) .arrow { transform: translate(2px, -2px); }
+    }
+    @container (min-width: 30.01rem) and (max-width: 59rem) {
+      ul:has(> li:nth-child(4):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @container (min-width: 59rem) {
+      ul:has(> li:is(:nth-child(5), :nth-child(6)):last-child) {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+    @container (max-width: 30rem) {
+      ul { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
+      a { border-radius: 1.125rem; }
+      article {
+        grid-template-columns: min(20%, 4.5rem) minmax(0, 1fr) auto;
+        grid-template-areas: "art title arrow" "art address arrow";
+        gap: .125rem clamp(.625rem, 3.8vw, 1rem);
+        align-items: center;
+        padding: 1rem;
+      }
+      .art { inline-size: 100%; margin: 0; }
+      article p { font-size: .875rem; }
+    }
+    @media (max-width: 34rem) {
+      main.html-sheet { padding-block: 2rem; }
+      .html-intro h1 { margin-block-start: 1rem; }
+      .html-intro::after { margin-top: 1.125rem; }
+      .html-intro .bio { max-inline-size: 20rem; margin-inline: auto; }
+      .bio span { display: block; }
+      .bio .separator { display: none; }
+    }
+    @media (max-width: 34rem) and (max-height: 40rem) {
+      main.html-sheet { padding-block: 1rem; }
+      .avatar { inline-size: 4rem; }
+      .html-intro h1, .html-intro::after { margin-block-start: .75rem; }
+      nav ul { margin-block-start: 1.25rem; gap: .5rem; }
+      article { padding-block: .75rem; }
+    }
+    @media (forced-colors: active) {
+      a { border-color: LinkText; }
+      .html-sheet :focus-visible { outline-color: Highlight; }
     }
   </style>
 </head>
 <body>
-  <main>
-    <div class="card">
-      <div class="avatar" role="img" aria-label="Vladimir Vlasov"></div>
+  <main class="html-sheet">
+    <header class="html-intro" lang="en">
+      <img class="avatar" src="/avatar.jpg" width="320" height="320" alt="">
       <h1>Vladimir Vlasov</h1>
-      <ul class="bio">
-        <li>man</li>
-        <li>husband</li>
-        <li>father</li>
-        <li>son</li>
-        <li>brother</li>
-        <li>manager</li>
-        <li>triathlete</li>
+      <p class="bio"><span>man · husband · father · son</span><span class="separator"> · </span><span>brother · manager · triathlete</span></p>
+    </header>
+    <nav aria-label="Мои сайты">
+      <ul>
+        {%- assign addresses = site.data.sites -%}
+        {%- comment -%}Also include public folders served directly by this Pages repository.{%- endcomment -%}
+        {%- assign files = site.pages | concat: site.static_files -%}
+        {%- assign hidden = 'assets,static,admin,api,dev,test,private,draft,drafts,staging,preview' | split: ',' -%}
+        {%- for file in files -%}
+          {%- assign path = file.path | prepend: '/' | replace: '//', '/' | split: '/' -%}
+          {%- if path.size != 3 or file.listed == false or file.sitemap == false -%}{%- continue -%}{%- endif -%}
+          {%- unless path[2] == 'index.html' or path[2] == 'index.md' -%}{%- continue -%}{%- endunless -%}
+          {%- assign slug = path[1] | slugify -%}
+          {%- if slug != path[1] or hidden contains slug -%}{%- continue -%}{%- endif -%}
+          {%- assign folder = '/' | append: slug | append: '/' -%}
+          {%- assign index = folder | append: 'index.html' -%}
+          {%- assign url = file.url | default: file.path | prepend: '/' | replace: '//', '/' -%}
+          {%- unless url == index or url == folder -%}{%- continue -%}{%- endunless -%}
+          {%- assign address = 'vvmdot.ru/' | append: slug -%}
+          {%- assign addresses = addresses | push: address -%}
+        {%- endfor -%}
+        {%- assign addresses = addresses | uniq -%}
+        {% for address in addresses %}
+        <li>
+          <a href="https://{{ address | escape }}/" rel="nofollow noreferrer">
+            <article>
+              {% include illustration.html site=address %}
+              <h2>
+                {%- case address -%}
+                {%- when 'books.vvmdot.ru' -%}Книги
+                {%- when 'movies.vvmdot.ru' -%}Фильмы
+                {%- when 'shows.vvmdot.ru' -%}Сериалы
+                {%- when 'money.vvmdot.ru' -%}Финансы
+                {%- else -%}
+                  {{- address | remove_first: 'vvmdot.ru/' | remove: '.vvmdot.ru' | replace: '-', ' ' | capitalize | escape -}}
+                {%- endcase -%}
+              </h2>
+              <p>{{ address | escape }}</p>
+              <svg class="arrow" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true">
+                <path d="M5 19 19 5M6 5h13v13"/>
+              </svg>
+            </article>
+          </a>
+        </li>
+        {% endfor %}
       </ul>
-    </div>
+    </nav>
   </main>
 </body>
 </html>
